@@ -1,0 +1,6 @@
+{
+  "name": "برا السالفة (Bra Alsalfa)",
+  "description": "Arabic Multiplayer Party Game (Pass-the-Phone) where players guess who is Out of the Loop (Bra Alsalfa). Includes conversational prompt phases, dynamic AI word guessers, and interactive sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
